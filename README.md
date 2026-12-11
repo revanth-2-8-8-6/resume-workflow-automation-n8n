@@ -5,9 +5,7 @@ A human-in-the-loop candidate rejection pipeline built with n8n and a local Olla
 Most rejection emails say "we went with other candidates", or there is no reply at all. This workflow drafts a respectful, specific email that explains job-related skill gaps and suggests how to grow. A recruiter approves every email before it is sent.
 
 > **Status:** Prototype tested with sample data. All names, emails and company details are placeholders.
-
-![Workflow canvas](screenshots/canvas.png)
-
+> 
 ## How it works
 
 1. **Trigger:** a candidate's status becomes "Rejected" (a human makes this decision).
